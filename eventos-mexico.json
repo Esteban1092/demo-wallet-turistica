@@ -1,0 +1,1273 @@
+{
+ "events": [
+  {
+   "name": "Clubz — Texturas en vivo",
+   "date": "2026-12-15",
+   "dates": "15 dic 2026",
+   "venue": "Lunario del Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2026-12-15",
+   "dates": "15 y 16 dic 2026",
+   "dest": null,
+   "name": "Mon Laferte",
+   "type": "concierto",
+   "venue": "Auditorio Banamex"
+  },
+  {
+   "city": "Querétaro",
+   "date": "2026-12-15",
+   "dates": "15 dic 2026",
+   "dest": null,
+   "name": "Ricardo Arjona",
+   "type": "concierto",
+   "venue": "Estadio Corregidora"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-16",
+   "dates": "16 dic 2026",
+   "dest": "arena",
+   "name": "Camila — Adiós World Tour",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2026-12-16",
+   "dates": "16, 17 y 18 dic 2026",
+   "dest": null,
+   "name": "Grupo Frontera",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-16",
+   "dates": "16 y 17 dic 2026",
+   "dest": "gnp",
+   "name": "Maná",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "name": "Paulina Goto",
+   "date": "2026-12-16",
+   "dates": "16 dic 2026",
+   "venue": "Lunario del Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Toluca",
+   "date": "2026-12-16",
+   "dates": "16 dic 2026",
+   "dest": null,
+   "name": "Romeo Santos",
+   "type": "concierto",
+   "venue": "Estadio Toluca 80"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2026-12-17",
+   "dates": "17 dic 2026",
+   "dest": null,
+   "name": "Enjambre",
+   "type": "concierto",
+   "venue": "Auditorio Banamex"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-18",
+   "dates": "18 y 19 dic 2026",
+   "dest": "arena",
+   "name": "Banda MS — Somos MS Tour 2026",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "name": "División Minúscula",
+   "date": "2026-12-18",
+   "dates": "18 dic 2026",
+   "venue": "Palacio de los Deportes",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "gnp"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-18",
+   "dates": "18 al 23 dic 2026",
+   "dest": "auditorio",
+   "name": "El Cascanueces",
+   "type": "espectáculo",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-18",
+   "dates": "18 dic 2026",
+   "dest": "auditorio",
+   "name": "Fernando Delgadillo — El Caminante",
+   "type": "concierto",
+   "venue": "Lunario del Auditorio Nacional"
+  },
+  {
+   "name": "La Cotorrisa",
+   "date": "2026-12-18",
+   "dates": "18 dic 2026",
+   "venue": "Auditorio Telmex",
+   "city": "Guadalajara",
+   "type": "espectáculo",
+   "dest": null
+  },
+  {
+   "name": "Los Bukis — La Despedida",
+   "date": "2026-12-18",
+   "dates": "18 y 19 dic 2026",
+   "venue": "Coliseo GNP Seguros",
+   "city": "Guadalajara",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "city": "León",
+   "date": "2026-12-18",
+   "dates": "18 dic 2026",
+   "dest": null,
+   "name": "María José",
+   "type": "concierto",
+   "venue": "Poliforum"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2026-12-19",
+   "dates": "19 dic 2026",
+   "dest": null,
+   "name": "Enjambre",
+   "type": "concierto",
+   "venue": "Auditorio Telmex"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2026-12-19",
+   "dates": "19 dic 2026",
+   "dest": null,
+   "name": "La Firma",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-19",
+   "dates": "19 y 20 dic 2026",
+   "dest": "azteca",
+   "name": "Ricardo Arjona",
+   "type": "concierto",
+   "venue": "Estadio Banorte"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2026-12-20",
+   "dates": "20 dic 2026",
+   "dest": null,
+   "name": "Camila",
+   "type": "concierto",
+   "venue": "Arena Guadalajara"
+  },
+  {
+   "name": "Endurance 24",
+   "date": "2026-12-20",
+   "dates": "20 dic 2026",
+   "venue": "Autódromo Hnos. Rodríguez",
+   "city": "Ciudad de México",
+   "type": "deporte",
+   "dest": "gnp"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-20",
+   "dates": "20 dic 2026",
+   "dest": "auditorio",
+   "name": "Javiera Mena — 20 años Esquemas Juveniles",
+   "type": "concierto",
+   "venue": "Lunario del Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-23",
+   "dates": "23 y 28 dic 2026",
+   "dest": null,
+   "name": "El Gran Showman — Movie Concert",
+   "type": "espectáculo",
+   "venue": "Teatro Xola Julio Prieto"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-26",
+   "dates": "26 dic 2026",
+   "dest": "gnp",
+   "name": "Panteón Rococó",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "city": "Acapulco",
+   "date": "2026-12-29",
+   "dates": "29 dic 2026",
+   "dest": null,
+   "name": "Emmanuel & Mijares",
+   "type": "concierto",
+   "venue": "Arena GNP Seguros"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2026-12-30",
+   "dates": "30 dic 2026",
+   "dest": null,
+   "name": "Harry Potter — Concierto Tributo Audiovisual",
+   "type": "espectáculo",
+   "venue": "Teatro Xola Julio Prieto"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-01-08",
+   "dates": "8 ene 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Jalisco"
+  },
+  {
+   "name": "Gala Sinfónica Coral",
+   "date": "2027-01-09",
+   "dates": "9 ene 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "espectáculo",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-10",
+   "dates": "10 ene 2027",
+   "dest": "gnp",
+   "name": "Diplo's Run Club",
+   "type": "deporte",
+   "venue": "Autódromo Hnos. Rodríguez"
+  },
+  {
+   "city": "Morelia",
+   "date": "2027-01-10",
+   "dates": "10 ene 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Morelos"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-01-11",
+   "dates": "11, 12, 14, 15 y 16 ene 2027",
+   "dest": null,
+   "name": "Fuerza Regida",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-11",
+   "dates": "11 ene 2027",
+   "dest": "auditorio",
+   "name": "The Music of Billy Joel and Elton John",
+   "type": "espectáculo",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-13",
+   "dates": "13 ene 2027",
+   "dest": "auditorio",
+   "name": "Hayley Williams — The Hayley Williams Show",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-15",
+   "dates": "15 ene 2027",
+   "dest": "arena",
+   "name": "Alejandra Guzmán",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-01-15",
+   "dates": "15 ene 2027",
+   "dest": null,
+   "name": "Hayley Williams — The Hayley Williams Show",
+   "type": "concierto",
+   "venue": "Auditorio Banamex"
+  },
+  {
+   "city": "Querétaro",
+   "date": "2027-01-15",
+   "dates": "15 ene 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Finsus Conspiradores"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-15",
+   "dates": "15 ene 2027",
+   "dest": "auditorio",
+   "name": "La Adictiva — Haciendo Historia Tour 2027",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-16",
+   "dates": "16 ene 2027",
+   "dest": "arena",
+   "name": "AAA Lucha Libre Worldwide",
+   "type": "espectáculo",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-16",
+   "dates": "16 ene 2027",
+   "dest": "auditorio",
+   "name": "Apocalyptica",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-01-16",
+   "dates": "16 ene 2027",
+   "dest": null,
+   "name": "Dragon Ball Live Symphonic",
+   "type": "espectáculo",
+   "venue": "Auditorio Telmex"
+  },
+  {
+   "name": "Fórmula E — Mexico City E-Prix 2027",
+   "date": "2027-01-16",
+   "dates": "16 ene 2027",
+   "venue": "Autódromo Hnos. Rodríguez",
+   "city": "Ciudad de México",
+   "type": "deporte",
+   "dest": "gnp"
+  },
+  {
+   "city": "Puebla",
+   "date": "2027-01-16",
+   "dates": "16 ene 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Hermanos Serdán"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-17",
+   "dates": "17 ene 2027",
+   "dest": "auditorio",
+   "name": "Cinema Concert Festival: Interstellar Live",
+   "type": "espectáculo",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-01-17",
+   "dates": "17 ene 2027",
+   "dest": null,
+   "name": "Hayley Williams — The Hayley Williams Show",
+   "type": "concierto",
+   "venue": "Auditorio Telmex"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-01-21",
+   "dates": "21 ene 2027",
+   "dest": null,
+   "name": "Black Label Society",
+   "type": "concierto",
+   "venue": "Showcenter Complex"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-21",
+   "dates": "21 ene 2027",
+   "dest": "auditorio",
+   "name": "Fangoria",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-22",
+   "dates": "22 ene 2027",
+   "dest": "auditorio",
+   "name": "Gloria Trevi — Celebration",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Saltillo",
+   "date": "2027-01-22",
+   "dates": "22 ene 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Francisco I. Madero"
+  },
+  {
+   "city": "Torreón",
+   "date": "2027-01-23",
+   "dates": "23 ene 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Revolución"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-23",
+   "dates": "23 ene 2027",
+   "dest": "arena",
+   "name": "La La Land In Concert",
+   "type": "espectáculo",
+   "venue": "Arena CDMX"
+  },
+  {
+   "name": "La Última Caravana del Rock and Roll — La Despedida",
+   "date": "2027-01-23",
+   "dates": "23 ene 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-23",
+   "dates": "23 ene 2027",
+   "dest": "gnp",
+   "name": "Liran' Roll",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-23",
+   "dates": "23 ene 2027",
+   "dest": "gnp",
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "name": "Ópera MET: La Fanciulla del West",
+   "date": "2027-01-23",
+   "dates": "23 ene 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "espectáculo",
+   "dest": "auditorio"
+  },
+  {
+   "name": "El Mundo de Fede Vigevani",
+   "date": "2027-01-24",
+   "dates": "24 ene 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "espectáculo",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-28",
+   "dates": "28 ene al 7 feb 2027",
+   "dest": "gnp",
+   "name": "Fuerza Regida",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "name": "Kaia Lana",
+   "date": "2027-01-28",
+   "dates": "28 ene 2027",
+   "venue": "Lunario del Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "auditorio"
+  },
+  {
+   "name": "Lucero",
+   "date": "2027-01-28",
+   "dates": "28 ene 2027",
+   "venue": "Auditorio Telmex",
+   "city": "Guadalajara",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-29",
+   "dates": "29 y 30 ene 2027",
+   "dest": null,
+   "name": "sombr — You Are the Reason Tour",
+   "type": "concierto",
+   "venue": "Pepsi Center WTC"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-30",
+   "dates": "30 y 31 ene 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Ciudad de los Deportes"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-30",
+   "dates": "30 ene 2027",
+   "dest": "arena",
+   "name": "Mónica Naranjo — Fin de Gira",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Torreón",
+   "date": "2027-01-30",
+   "dates": "30 ene 2027",
+   "dest": null,
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Coliseo Centenario"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-01-30",
+   "dates": "30 ene 2027",
+   "dest": "gnp",
+   "name": "Yandel Sinfónico",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-02",
+   "dates": "2 feb 2027",
+   "dest": "auditorio",
+   "name": "Saint Levant",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-04",
+   "dates": "4 feb 2027",
+   "dest": "arena",
+   "name": "Grandiosas",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-04",
+   "dates": "4 feb 2027",
+   "dest": "auditorio",
+   "name": "Melendi",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-05",
+   "dates": "5 feb 2027",
+   "dest": "auditorio",
+   "name": "Carlos Sadness",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Tijuana",
+   "date": "2027-02-05",
+   "dates": "5 feb 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Caliente"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-02-05",
+   "dates": "5 feb 2027",
+   "dest": null,
+   "name": "Ramón Ayala — Historia de un Final",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-05",
+   "dates": "5 feb 2027",
+   "dest": "gnp",
+   "name": "The Warning",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "name": "Espinoza Paz",
+   "date": "2027-02-06",
+   "dates": "6 feb 2027",
+   "venue": "Auditorio Banamex",
+   "city": "Monterrey",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "name": "Franco Escamilla",
+   "date": "2027-02-06",
+   "dates": "6 feb 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "espectáculo",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Mexicali",
+   "date": "2027-02-06",
+   "dates": "6 feb 2027",
+   "dest": null,
+   "name": "Junior H",
+   "type": "concierto",
+   "venue": "Estadio Nido de los Águilas"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-06",
+   "dates": "6 feb 2027",
+   "dest": "arena",
+   "name": "Los Parras",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-07",
+   "dates": "7 feb 2027",
+   "dest": "auditorio",
+   "name": "Sin Bandera",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-09",
+   "dates": "9 feb 2027",
+   "dest": "gnp",
+   "name": "Kenshi Yonezu",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-10",
+   "dates": "10 feb 2027",
+   "dest": "auditorio",
+   "name": "Lali — Bailar o Morir Tour",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "name": "Adrián Uribe",
+   "date": "2027-02-11",
+   "dates": "11 feb 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "espectáculo",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-11",
+   "dates": "11, 12 y 18 feb 2027",
+   "dest": "arena",
+   "name": "Ana Gabriel — Claro de Luna Tour",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-12",
+   "dates": "12 y 13 feb 2027",
+   "dest": "gnp",
+   "name": "Hilary Duff — The Lucky Me Tour",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "city": "Tijuana",
+   "date": "2027-02-13",
+   "dates": "13 feb 2027",
+   "dest": null,
+   "name": "Camilo — Para Cuando Sean Mayores Tour",
+   "type": "concierto",
+   "venue": "El Trompo"
+  },
+  {
+   "name": "Jorge Medina y Josi Cuen",
+   "date": "2027-02-13",
+   "dates": "13 y 14 feb 2027",
+   "venue": "Monumental Plaza de Toros La México",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "name": "Jesse & Joy — El Amor de México",
+   "date": "2027-02-14",
+   "dates": "14 feb 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-02-15",
+   "dates": "15 feb 2027",
+   "dest": null,
+   "name": "Hilary Duff — The Lucky Me Tour",
+   "type": "concierto",
+   "venue": "Auditorio Telmex"
+  },
+  {
+   "name": "Mentiras — All Stars",
+   "date": "2027-02-17",
+   "dates": "17 feb 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "espectáculo",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-17",
+   "dates": "17 feb 2027",
+   "dest": "gnp",
+   "name": "Pitbull — I'm Back",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "city": "Querétaro",
+   "date": "2027-02-19",
+   "dates": "19 feb 2027",
+   "dest": null,
+   "name": "Camilo — Para Cuando Sean Mayores Tour",
+   "type": "concierto",
+   "venue": "Auditorio Josefa Ortiz de Domínguez"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-19",
+   "dates": "19, 20 y 21 feb 2027",
+   "dest": "gnp",
+   "name": "Electric Daisy Carnival (EDC) 2027",
+   "type": "festival",
+   "venue": "Autódromo Hnos. Rodríguez"
+  },
+  {
+   "name": "Espinoza Paz",
+   "date": "2027-02-19",
+   "dates": "19 feb 2027",
+   "venue": "Auditorio Telmex",
+   "city": "Guadalajara",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-02-20",
+   "dates": "20 feb 2027",
+   "dest": null,
+   "name": "Ana Gabriel — Claro de Luna Tour",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-20",
+   "dates": "20 feb 2027",
+   "dest": "arena",
+   "name": "Camilo — Para Cuando Sean Mayores Tour",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "name": "Jorge Drexler",
+   "date": "2027-02-20",
+   "dates": "20 feb 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "auditorio"
+  },
+  {
+   "name": "Marca Registrada",
+   "date": "2027-02-20",
+   "dates": "20 feb 2027",
+   "venue": "Auditorio Telmex",
+   "city": "Guadalajara",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-21",
+   "dates": "21 feb 2027",
+   "dest": "auditorio",
+   "name": "Leyendas de la Cumbia",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-21",
+   "dates": "21 feb 2027",
+   "dest": "gnp",
+   "name": "Tiësto",
+   "type": "concierto",
+   "venue": "Autódromo Hnos. Rodríguez"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-02-23",
+   "dates": "23 feb 2027",
+   "dest": null,
+   "name": "Tame Impala — Deadbeat Tour",
+   "type": "concierto",
+   "venue": "Arena VFG"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-23",
+   "dates": "23, 26 y 28 feb, 2 mar 2027",
+   "dest": "gnp",
+   "name": "U2 — The Greatest Show",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-02-24",
+   "dates": "24 feb 2027",
+   "dest": null,
+   "name": "Westlife — 25th Anniversary World Tour",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-25",
+   "dates": "25 feb 2027",
+   "dest": "gnp",
+   "name": "La Roux",
+   "type": "concierto",
+   "venue": "Pabellón Oeste del Palacio de los Deportes"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-25",
+   "dates": "25 feb 2027",
+   "dest": "auditorio",
+   "name": "Mijares Sinfónico",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-02-25",
+   "dates": "25 feb 2027",
+   "dest": null,
+   "name": "Westlife — 25th Anniversary World Tour",
+   "type": "concierto",
+   "venue": "Arena Guadalajara"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-26",
+   "dates": "26 feb 2027",
+   "dest": "arena",
+   "name": "Cornelio Vega",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-26",
+   "dates": "26 y 27 feb 2027",
+   "dest": "auditorio",
+   "name": "Lupita D'Alessio",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Querétaro",
+   "date": "2027-02-27",
+   "dates": "27 feb 2027",
+   "dest": null,
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Auditorio Josefa Ortiz de Domínguez"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-27",
+   "dates": "27 feb 2027",
+   "dest": "arena",
+   "name": "Westlife — 25th Anniversary World Tour",
+   "type": "concierto",
+   "venue": "Arena CDMX"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-28",
+   "dates": "28 feb 2027",
+   "dest": "auditorio",
+   "name": "Sentidos Opuestos",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-02-28",
+   "dates": "28 feb y 1 mar 2027",
+   "dest": "gnp",
+   "name": "Tame Impala — Deadbeat Tour",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-03",
+   "dates": "3 mar 2027",
+   "dest": "auditorio",
+   "name": "Foreigner",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "name": "Alexa Zuart",
+   "date": "2027-03-05",
+   "dates": "5 mar 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "espectáculo",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-03-05",
+   "dates": "5 mar 2027",
+   "dest": null,
+   "name": "Camilo — Para Cuando Sean Mayores Tour",
+   "type": "concierto",
+   "venue": "Arena Guadalajara"
+  },
+  {
+   "name": "Peter Hook and the Light",
+   "date": "2027-03-05",
+   "dates": "5 mar 2027",
+   "venue": "Pabellón del Palacio de los Deportes",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "gnp"
+  },
+  {
+   "name": "Arch Enemy",
+   "date": "2027-03-06",
+   "dates": "6 mar 2027",
+   "venue": "Pepsi Center WTC",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-03-06",
+   "dates": "6 mar 2027",
+   "dest": null,
+   "name": "Camilo — Para Cuando Sean Mayores Tour",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-06",
+   "dates": "6 mar 2027",
+   "dest": "gnp",
+   "name": "El Trono de México",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "name": "Hakuna — La Gira",
+   "date": "2027-03-06",
+   "dates": "6 mar 2027",
+   "venue": "Auditorio Nacional",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "auditorio"
+  },
+  {
+   "city": "Veracruz",
+   "date": "2027-03-06",
+   "dates": "6 mar 2027",
+   "dest": null,
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Auditorio Benito Juárez"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-03-09",
+   "dates": "9 mar 2027",
+   "dest": null,
+   "name": "Interpol",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-11",
+   "dates": "11 mar 2027",
+   "dest": "gnp",
+   "name": "BABYMONSTER",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "city": "Mérida",
+   "date": "2027-03-11",
+   "dates": "11 mar 2027",
+   "dest": null,
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Foro GNP"
+  },
+  {
+   "name": "Edén Muñoz — La Magia de Conectar Tour",
+   "date": "2027-03-13",
+   "dates": "13 mar 2027",
+   "venue": "Monumental Plaza de Toros La México",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-13",
+   "dates": "13 y 14 mar 2027",
+   "dest": "gnp",
+   "name": "Vive Latino 2027",
+   "type": "festival",
+   "venue": "Estadio GNP"
+  },
+  {
+   "name": "Lila Downs",
+   "date": "2027-03-14",
+   "dates": "14 mar 2027",
+   "venue": "Auditorio Telmex",
+   "city": "Guadalajara",
+   "type": "concierto",
+   "dest": null
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-03-16",
+   "dates": "16 mar 2027",
+   "dest": null,
+   "name": "Placebo — 30th Anniversary Tour",
+   "type": "concierto",
+   "venue": "Auditorio Telmex"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-03-17",
+   "dates": "17 mar 2027",
+   "dest": null,
+   "name": "Jungle — World Tour 2027",
+   "type": "concierto",
+   "venue": "Auditorio Telmex"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-18",
+   "dates": "18 mar 2027",
+   "dest": "auditorio",
+   "name": "Julio Preciado",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "León",
+   "date": "2027-03-18",
+   "dates": "18 mar 2027",
+   "dest": null,
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Domo de la Feria"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-03-18",
+   "dates": "18 mar 2027",
+   "dest": null,
+   "name": "Placebo — 30th Anniversary Tour",
+   "type": "concierto",
+   "venue": "Auditorio Banamex"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-19",
+   "dates": "19 mar 2027",
+   "dest": "gnp",
+   "name": "Jungle — World Tour 2027",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "name": "Ye (Kanye West)",
+   "date": "2027-03-19",
+   "dates": "19 mar 2027",
+   "venue": "Estadio Banorte",
+   "city": "Ciudad de México",
+   "type": "concierto",
+   "dest": "azteca"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-20",
+   "dates": "20 mar 2027",
+   "dest": "gnp",
+   "name": "Farruko — RESURGE Tour",
+   "type": "concierto",
+   "venue": "Palacio de los Deportes"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-03-22",
+   "dates": "22 mar 2027",
+   "dest": null,
+   "name": "Jungle — World Tour 2027",
+   "type": "concierto",
+   "venue": "Auditorio Banamex"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-03-24",
+   "dates": "24 mar 2027",
+   "dest": "auditorio",
+   "name": "Lavoe Sinfónico by Joseph Amado",
+   "type": "concierto",
+   "venue": "Auditorio Nacional"
+  },
+  {
+   "city": "Puebla",
+   "date": "2027-03-27",
+   "dates": "27 mar 2027",
+   "dest": null,
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Auditorio GNP Seguros"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-04-07",
+   "dates": "7 abr 2027",
+   "dest": null,
+   "name": "Deep Purple",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Monterrey",
+   "date": "2027-04-09",
+   "dates": "9 abr 2027",
+   "dest": null,
+   "name": "NSQK",
+   "type": "concierto",
+   "venue": "Arena Monterrey"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-04-10",
+   "dates": "10 abr 2027",
+   "dest": null,
+   "name": "Deep Purple",
+   "type": "concierto",
+   "venue": "Estadio Fray Nano"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-04-10",
+   "dates": "10 abr 2027",
+   "dest": "gnp",
+   "name": "Louis Tomlinson",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "city": "Guadalajara",
+   "date": "2027-04-12",
+   "dates": "12 abr 2027",
+   "dest": null,
+   "name": "Deep Purple",
+   "type": "concierto",
+   "venue": "Arena Guadalajara"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-04-17",
+   "dates": "17 abr 2027",
+   "dest": "gnp",
+   "name": "Backstreet Boys",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-05-01",
+   "dates": "1 may 2027",
+   "dest": "gnp",
+   "name": "Kygo",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  },
+  {
+   "city": "Ciudad de México",
+   "date": "2027-05-08",
+   "dates": "8 may 2027",
+   "dest": "gnp",
+   "name": "David Guetta",
+   "type": "concierto",
+   "venue": "Estadio GNP"
+  }
+ ]
+}
